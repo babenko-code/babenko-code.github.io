@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Андрей Бабенко on </title>
+    <link>/</link>
+    <description>Recent content in Андрей Бабенко on </description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Контакты</title>
+      <link>/contacts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/contacts/</guid>
+      <description>&lt;h1 id=&#34;-связаться-со-мной&#34;&gt;📫 Связаться со мной&lt;/h1&gt;&#xA;&lt;p&gt;Если у вас есть предложения о сотрудничестве или вопросы — буду рад связаться.&lt;/p&gt;&#xA;&lt;h2 id=&#34;контакты&#34;&gt;Контакты&lt;/h2&gt;&#xA;&lt;p&gt;GitHub&lt;br&gt;&#xA;&lt;a href=&#34;https://github.com/babenko-code&#34;&gt;https://github.com/babenko-code&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Telegram&lt;br&gt;&#xA;&lt;a href=&#34;https://t.me/House45B&#34;&gt;https://t.me/House45B&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Email&lt;br&gt;&#xA;&lt;a href=&#34;mailto:House45B@yandex.ru&#34;&gt;House45B@yandex.ru&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Rutube&#xA;&lt;a href=&#34;https://rutube.ru/channel/24714409/&#34;&gt;https://rutube.ru/channel/24714409/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Обо мне</title>
+      <link>/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/about/</guid>
+      <description>&lt;h1 id=&#34;-обо-мне&#34;&gt;👨‍💻 Обо мне&lt;/h1&gt;&#xA;&lt;p&gt;Меня зовут &lt;strong&gt;Андрей Бабенко&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Я IT-специалист с опытом работы в области:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;поддержки IT-инфраструктуры&lt;/li&gt;&#xA;&lt;li&gt;системного администрирования&lt;/li&gt;&#xA;&lt;li&gt;решения технических задач&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-моя-цель&#34;&gt;🎯 Моя цель&lt;/h2&gt;&#xA;&lt;p&gt;Стать backend-разработчиком и работать над созданием надёжных серверных приложений и API.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-сейчас-изучаю&#34;&gt;📚 Сейчас изучаю&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Java&lt;/li&gt;&#xA;&lt;li&gt;Spring Boot&lt;/li&gt;&#xA;&lt;li&gt;REST API&lt;/li&gt;&#xA;&lt;li&gt;архитектуру backend-систем&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-постоянно-развиваюсь&#34;&gt;🚀 Постоянно развиваюсь&lt;/h2&gt;&#xA;&lt;p&gt;Я регулярно изучаю новые технологии и применяю их в собственных проектах.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Проекты</title>
+      <link>/projects/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/projects/</guid>
+      <description>&lt;h1 id=&#34;-мои-проекты&#34;&gt;📂 Мои проекты&lt;/h1&gt;&#xA;&lt;p&gt;Здесь представлены некоторые проекты, которые я создаю в процессе обучения backend-разработке.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-telegram-bot&#34;&gt;🔹 Telegram Bot&lt;/h2&gt;&#xA;&lt;p&gt;Бот для управления задачами и напоминаниями.&lt;/p&gt;&#xA;&lt;p&gt;Технологии:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Python&lt;/li&gt;&#xA;&lt;li&gt;Telegram API&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-backend-api&#34;&gt;🔹 Backend API&lt;/h2&gt;&#xA;&lt;p&gt;REST API для управления задачами.&lt;/p&gt;&#xA;&lt;p&gt;Технологии:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;C#&lt;/li&gt;&#xA;&lt;li&gt;ASP.NET Core&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-parser--automation-tool&#34;&gt;🔹 Parser / Automation Tool&lt;/h2&gt;&#xA;&lt;p&gt;Инструмент для автоматизации обработки данных.&lt;/p&gt;&#xA;&lt;p&gt;Технологии:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Python&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>
